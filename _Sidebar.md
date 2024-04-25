@@ -1,7 +1,6 @@
   * [Home](https://github.com/garagino/FollowLine/wiki/Home)
   * [Sobre Nós](https://github.com/garagino/FollowLine/wiki/Sobre-nós)
+    * [Roadmap](https://github.com/garagino/FollowLine/wiki/Home)
   * [PID](https://github.com/garagino/FollowLine/wiki/PID)
-    * [Tutorial mode](https://github.com/garagino/FollowLine/wiki/Home)
-    * [Init mode](https://github.com/garagino/FollowLine/wiki/Home)
-    * [Command line modifiers](https://github.com/garagino/FollowLine/wiki/Home)
-  * [Roadmap](https://github.com/garagino/FollowLine/wiki/Home)
+
+
