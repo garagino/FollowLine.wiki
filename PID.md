@@ -27,3 +27,13 @@ Existem 2 tipos de sistemas de controle: Os de malha aberta, e Os de malha fecha
   * Exemplos incluem sistemas de controle de temperatura, posicionamento de robôs e sistemas de controle de velocidade de veículos.
 
 ![Follow Line (4)](https://github.com/garagino/FollowLine/assets/43974512/292e0eb8-bf6f-452f-92ef-207313b5f96b)
+
+
+***
+
+
+# Como Nós Usamos o Sistema de controle?
+
+
+
+> Agradecimento especial ao [@joaosgotti](https://github.com/joaosgotti) por ter dado uma aula sobre sistemas de controle para o nosso Time
