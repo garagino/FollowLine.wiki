@@ -44,5 +44,28 @@ Existem várias Estratégias de controle, que são os métodos, técnicas ou abo
 
 Dado um esquema antigo como representação, mas a lógica continua a mesma independente das atualizações, existem 2 áreas destacadas, são as entradas e saídas que fazem parte do sistema, no componente marcado como "1" é o sensor que vai ler a linha, e o "2" os motores que movem o robô. O nosso sensor é formado por um array de 8 sensores que lêem de 0 a 2500(sendo 0 branco e 2500 Preto) a biblioteca da pololu que foi feita para esse sensor retorna o valor estimado de onde a linha branca está no sensor. A partir do input continuo(por isso é um sistema de controle de malha fechada) do sensor a velocidade dos motores serão alteradas para manter o robô com a linha no centro do sensor.
 
+***
+
+# PID (Proportional–integral–derivative controller)
+
+Dado tudo isso, O que é PID? São controladores comumente usados em sistemas de controle de malha fechada.  Ele recebe o sinal de erro, que é a diferença entre a saída medida do sistema e a referência desejada. Eles ajustam a saída com base em três componentes: proporcional, integral e derivativo. Esses controladores são amplamente utilizados devido à sua simplicidade e eficácia em uma variedade de aplicações.
+
+![Follow Line (5)](https://github.com/garagino/FollowLine/assets/43974512/a4a235e8-0a38-422e-bbf1-4b2d5851c271)
+
+* O controlador PID calcula três termos de controle:
+  * O termo proporcional (P) é proporcional ao valor atual do erro.
+  * O termo integral (I) é proporcional à integral do erro ao longo do tempo.
+  * O termo derivativo (D) é proporcional à taxa de variação do erro.
+  * O sinal de controle resultante é a soma ponderada desses três termos.
+
+* Atuação no Sistema:
+  * O sinal de controle calculado pelo controlador PID é então enviado ao atuador do sistema.
+  * O atuador ajusta as condições do sistema de acordo com o sinal de controle recebido.
+  * Isso pode envolver a aplicação de uma força, a variação de uma entrada de energia, ou qualquer outra ação necessária para controlar o sistema.
+* Feedback:
+  * À medida que o sistema é controlado, os sensores continuam monitorando seu estado atual.
+  * Essas informações de feedback são enviadas de volta ao controlador, fechando o loop de controle.
+  * O controlador PID ajusta continuamente a saída com base no feedback recebido, mantendo assim o sistema o mais próximo possível do ponto de ajuste.
+
 
 > Agradecimento especial ao [@joaosgotti](https://github.com/joaosgotti) por ter dado uma aula sobre sistemas de controle para o nosso Time
