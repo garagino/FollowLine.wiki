@@ -53,9 +53,9 @@ Dado tudo isso, O que é PID? São controladores comumente usados em sistemas de
 ![Follow Line (5)](https://github.com/garagino/FollowLine/assets/43974512/a4a235e8-0a38-422e-bbf1-4b2d5851c271)
 
 * O controlador PID calcula três termos de controle:
-  * O termo proporcional (P) é proporcional ao valor atual do erro.
-  * O termo integral (I) é proporcional à integral do erro ao longo do tempo.
-  * O termo derivativo (D) é proporcional à taxa de variação do erro.
+  * O termo proporcional (P ou kp) é proporcional ao valor atual do erro.
+  * O termo integral (I ou ki) é proporcional à integral do erro ao longo do tempo.
+  * O termo derivativo (D ou kd) é proporcional à taxa de variação do erro.
   * O sinal de controle resultante é a soma ponderada desses três termos.
 
 * Atuação no Sistema:
@@ -67,5 +67,35 @@ Dado tudo isso, O que é PID? São controladores comumente usados em sistemas de
   * Essas informações de feedback são enviadas de volta ao controlador, fechando o loop de controle.
   * O controlador PID ajusta continuamente a saída com base no feedback recebido, mantendo assim o sistema o mais próximo possível do ponto de ajuste.
 
+Dada a definição, no nosso projeto o sistema recebe o feedback pelos sensores e apartir dele ajusta a velocidade dos motores fazendo a linha branca ficar ao centro, mas o PID tem um ponto negativo, para chegarmos nas constantes que usamos precisamos ficar testando até o robô completar a pista, depois de um longo tempo testando valores chegamos em valores que funcionam muito bem no nosso robô, conseguimos também adquirir uma experiência em como o PID se comportava de acordo com cada mudança que faziamos nos valores, mas esses pontos a seguir **NÃO SÃO CERTEZA PARA OS PROJETOS EM GERAL**, isso acontece provavelmente por conta de como nosso código foi implementado e nosso robô montado, mas não temos certeza, dado isso se estiverem seguindo nossa documentação talvez isso seja útil:
+
+**Proporcional**
+- É o erro: controla como vai fazer as curvas
+- Controla como fazer curvas
+- Se kp é pequeno:
+    - Ele vai fazer curvas suavemente ( quase em linha reta)
+- Se kp for alto
+    - Ele vai fazer as curvas abruptamente
+    - Ou/e Vai oscilar em linhas retas
+    - Ou vai fazer a curva muito fechada e sai da pista
+
+**Integrativa:**
+- Acumula erro: objetiva eliminar o erro residual adicionando um efeito de controle. Quando o erro for eliminado o termo integral para aumentar.
+- É inversamente proporcional a Kp (Kp diminiu com a diminuição do erro, mas o efeito integral aumenta
+- Ajuda o robo a parar de oscilar
+- Se Ki é muito alto ele vai oscilar mais ainda
+
+**Derivativa**
+- Calcula o erro atual e o erro anterior.
+- Kd vai ser alto quando ele entrar em uma curva fechada
+- Quanto mais rápida a mudança maior o controle e amortecimento.
+- Se Kd for pequeno demais:
+    - Não tem efeito
+- Se kd for alto demais:
+    - Se move muito lentamente
+    - Ou faz curvas que não existem
+
+
+***
 
 > Agradecimento especial ao [@joaosgotti](https://github.com/joaosgotti) por ter dado uma aula sobre sistemas de controle para o nosso Time
