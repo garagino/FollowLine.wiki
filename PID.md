@@ -18,9 +18,12 @@ Existem 2 tipos de sistemas de controle: Os de malha aberta, e Os de malha fecha
   * As ações de controle são baseadas apenas na entrada e não há correção com base na saída do sistema.
   * Exemplos incluem interruptores simples e sistemas de controle de tráfego semafórico.
  
-![Sistema de Controle Malha Aberta](imgur.com/a/qCwnqUH)
+![Follow Line (3)](https://github.com/garagino/FollowLine/assets/43974512/78a0b4af-c715-42b5-89d4-285438f5f531)
+
 
 * Sistemas de Controle de Malha Fechada:
   * São sistemas onde a saída é controlada com base no feedback do sistema.
   * O feedback é comparado com a referência desejada para determinar a ação de controle necessária.
   * Exemplos incluem sistemas de controle de temperatura, posicionamento de robôs e sistemas de controle de velocidade de veículos.
+
+![Follow Line (4)](https://github.com/garagino/FollowLine/assets/43974512/292e0eb8-bf6f-452f-92ef-207313b5f96b)
