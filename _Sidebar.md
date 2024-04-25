@@ -1,5 +1,5 @@
   * [Home](https://github.com/garagino/FollowLine/wiki/Home)
-  * [Installation](https://github.com/garagino/FollowLine/wiki/Home)
+  * [Sobre Nós](https://github.com/garagino/FollowLine/wiki/Sobre-nós)
   * [Usage](https://github.com/garagino/FollowLine/wiki/Home)
     * [Tutorial mode](https://github.com/garagino/FollowLine/wiki/Home)
     * [Init mode](https://github.com/garagino/FollowLine/wiki/Home)
