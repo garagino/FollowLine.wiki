@@ -5,17 +5,22 @@ Uma placa de circuito impresso é uma placa de algum material feito para substit
 Para o Follow Line o principal objetivo é eliminar os fios envolvendo o sensor QTR-8RC com a vespa e criar uma placa de cobre que seja capaz de ser o corpo do robô, com furos para a sustentação e etc.
 ## Modelagem da placa
 Estou utilizando o **KiCad**, o esquemático atual está dessa forma:
+
 ![image](https://github.com/garagino/FollowLine/assets/78111674/f8bd65c3-85fa-48ca-a5f5-651b51442794)
+
 Note que alguns fios foram trocados a ordem para que na placa fique de uma forma que nenhuma passe por cima da outra.
 
 A criação das trilhas e do 'corpo' da pcb foi feita também no KiCad e está da seguinte forma:
+
 ![image-1](https://github.com/garagino/FollowLine/assets/78111674/11a60f9d-c73d-438d-b3f4-af93d131602e)
+
 A ideia que tivemos com Lucas Guerra em alguma das nossas reuniões foi de utilizar dois header fêmea curvado que se conectam uns no outro e por fim se conectam no QTR e outro no circuito impresso, foi pensado dessa forma para que o sensor não fique tão alto e que, caso ocorra algum problema no sensor a troca poderia ser feita de forma mais rápida.
 
 ## Fabricação
 **Disclaimer: Não se guie apenas por esse guia para fazer a fabricação, existem diversos vídeos no youtube ensinando esse e outros processos, é essencial ver alguns deles.**
 
-Tendo as trilhas feitas é necessário fazer a impressão de uma folha a4 contendo as imagens da trilha, a imagem que eu achei mais adequada foi a seguinte:![image-2](https://github.com/garagino/FollowLine/assets/78111674/c9c26589-6d41-4311-be95-1ad4fbb98bf0)
+Tendo as trilhas feitas é necessário fazer a impressão de uma folha a4 contendo as imagens da trilha, a imagem que eu achei mais adequada foi a seguinte:
+![image-2](https://github.com/garagino/FollowLine/assets/78111674/c9c26589-6d41-4311-be95-1ad4fbb98bf0)
 
 Existem diversas maneiras de passar a imagem da pcb para a placa de fenolite, uma delas é usando papel couchê 170g (a que eu to tentando). Em alguma gráfica essa impressão deve ser realizada nessa gramatura. tendo essa folha em mão agora é necessário passar essa imagem para a placa de fenolite virgem.
 
@@ -23,6 +28,7 @@ Limpeza da placa: Utilizando de uma palha de aço (bombril) raspe toda a superf�
 
 
 Coloque um pouco de acetona ou removedor de unhas em cima da placa e cole o papel da placa, depois pressione o papel com a placa e aplique mais acetona, faça sempre pressão no papel para que a imagem seja passada corretamente para a placa.
+
 ![image-3](https://github.com/garagino/FollowLine/assets/78111674/1b00d71a-85f5-4582-8735-dcbfe8321285)
 
 (imagem da internet)
